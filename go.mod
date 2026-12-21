@@ -3,17 +3,17 @@ module github.com/boxesandglue/bagme
 go 1.25.0
 
 require (
-	github.com/boxesandglue/boxesandglue v0.2.111
-	github.com/boxesandglue/htmlbag v0.0.113
+	github.com/boxesandglue/boxesandglue v0.2.112
+	github.com/boxesandglue/htmlbag v0.0.114
 )
 
 require (
 	github.com/PuerkitoBio/goquery v1.12.0 // indirect
 	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/andybalholm/cascadia v1.3.4 // indirect
-	github.com/boxesandglue/baseline-pdf v1.1.38 // indirect
+	github.com/boxesandglue/baseline-pdf v1.1.39 // indirect
 	github.com/boxesandglue/gofpdi v1.0.26 // indirect
-	github.com/boxesandglue/svgreader v0.0.10 // indirect
+	github.com/boxesandglue/svgreader v0.0.11 // indirect
 	github.com/boxesandglue/textshape v0.0.23 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
