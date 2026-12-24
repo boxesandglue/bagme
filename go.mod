@@ -3,8 +3,8 @@ module github.com/boxesandglue/bagme
 go 1.25.0
 
 require (
-	github.com/boxesandglue/boxesandglue v0.2.115
-	github.com/boxesandglue/htmlbag v0.0.117
+	github.com/boxesandglue/boxesandglue v0.2.116
+	github.com/boxesandglue/htmlbag v0.0.118
 )
 
 require (

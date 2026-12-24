@@ -6,12 +6,12 @@ github.com/andybalholm/cascadia v1.3.4 h1:vM2lgh0Vru9Vwyfm4cQqWP2HHMW0u0+2PAW7Q3
 github.com/andybalholm/cascadia v1.3.4/go.mod h1:BLRmbRjpEtNKieZOCCvYj4RqN+KRA41GBe/5O+G93kM=
 github.com/boxesandglue/baseline-pdf v1.1.39 h1:eRQRHHNYhB8Y6XojKphOyQ+CmMWG4IZb2eN3aJxgOqo=
 github.com/boxesandglue/baseline-pdf v1.1.39/go.mod h1:ovezxOuRuw4wb7qREQ/LvPioNIQ/gx8lRMeceVR0vjk=
-github.com/boxesandglue/boxesandglue v0.2.115 h1:1D6+930kaV9aplWHQOa02204zZgz1XBPhgHkogxHJgo=
-github.com/boxesandglue/boxesandglue v0.2.115/go.mod h1:yheB7ceLdy51rZ+g47bMerY/3WqmzxTb/GKaEYVHsHE=
+github.com/boxesandglue/boxesandglue v0.2.116 h1:utfbfmNMmor3ytkw2j+h+Bcr1venkQM89LWBAMjEiJU=
+github.com/boxesandglue/boxesandglue v0.2.116/go.mod h1:yheB7ceLdy51rZ+g47bMerY/3WqmzxTb/GKaEYVHsHE=
 github.com/boxesandglue/gofpdi v1.0.26 h1:OGmo9+8bt7pvROmBapIU3CySAKIzOkMWxjsCeMm+bb4=
 github.com/boxesandglue/gofpdi v1.0.26/go.mod h1:UW30y0gG63duS5HQwI0HbKZcYVf1YUU5J4ceiVF0JAc=
-github.com/boxesandglue/htmlbag v0.0.117 h1:ycXbQD1/1nukwjI44ghH5rC5gTjUHvEwGmjrIeqrKTM=
-github.com/boxesandglue/htmlbag v0.0.117/go.mod h1:opuHFSfkCFCkawfou6kPyrPFAhGbKY0Ju4FdJSGZ208=
+github.com/boxesandglue/htmlbag v0.0.118 h1:Y0Cxdjky7FrHMzal//WwD9h+NlaFqe2kL/JZ/CI8X4M=
+github.com/boxesandglue/htmlbag v0.0.118/go.mod h1:Jxl8Z6YFLu/cajBF4pxtUbBrAlp5eSWoBcVptJzznJE=
 github.com/boxesandglue/svgreader v0.0.11 h1:PZrmzzmQL3S3GbZrBtI8LUn8l+aq7hSzDJIF7iZ28nk=
 github.com/boxesandglue/svgreader v0.0.11/go.mod h1:EGGvqEiNQsKBrnLYqDfMznN044fFcKkCHrXDLYJ56IY=
 github.com/boxesandglue/textshape v0.0.23 h1:i/uiEounH4I5oOkuXFN8Uhv5ak/FM1BWC9/jGFwTLIM=
